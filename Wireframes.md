@@ -5,7 +5,7 @@
 ![](https://i.ibb.co/58qHqm3/Log-in-Page.png)
 
 # Main Page
-![](https://i.ibb.co/DbNHzvr/main-page.png)
+![](https://i.ibb.co/7NbBY3C/main-page.png)
 
 # Post Modal 
 ![](https://i.ibb.co/NyWhf5L/post-modal.png)
